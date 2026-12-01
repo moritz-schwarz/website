@@ -10,7 +10,7 @@ title: "Teaching"
 - 2024    TA for Decision and Game Theory (BSc)
 
 # Masaryk University
-- 2026    Guest lecture (MSc) -- scheduled
+- 2026    Guest lecture (MSc)
 - 2025    Guest lecture in Competition Clinic (MSc)
 - 2024    Guest lecture in Competition Economics 2 (MSc)
 - 2023    Guest lecture in Competition Economics 2 (MSc)
