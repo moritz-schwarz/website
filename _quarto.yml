@@ -32,7 +32,7 @@ website:
   # footer settings
   page-footer: 
     left: |
-      <span class="faux-block">&#169; 2026 Moritz Schwarz</span>
+      <span class="faux-block">&#169; Moritz Schwarz</span>
     #background: light
     # center: |
     #   <span class="faux-block"><a </a></span>
